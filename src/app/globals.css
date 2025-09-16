@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Arimo&display=swap");
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0a0b0f;
+  --font-arimo: "Arimo";
+
+  /* Theme Variables */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+@theme {
+  --color-primary: #155aa8;
+  --color-prominent: white;
+  /* --color-greeny: #d8fe35; */
+  --color-greeny: #eae611;
+  /* --color-greeny: #178ccd; */
+  /* --color-greeny: #11a565; */
+  /* --color-greeny: #93c73e; */
+  --color-lightgray: #ffffff1a;
+  --color-lightgreen: #d8fe35;
+  --breakpoint-xs: 30rem;
+  --color-mediumgray: #f2f2f2;
+}
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-arimo);
+}
+
+@keyframes scrollTextX {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.scroll-text-horizontal {
+  animation: scrollTextX 50s linear infinite;
+  white-space: nowrap;
+}
+
+@media (min-width: 320px) {
+  ::-webkit-scrollbar {
+    width: 0px;
+    display: none;
+  }
+
+  /* Hide scrollbar for Firefox */
+  * {
+    scrollbar-width: none;
+  }
+
+  /* Hide scrollbar for Edge & IE */
+  *::-ms-scrollbar {
+    display: none;
+  }
+}
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.float {
+  animation: float 1s ease-in-out infinite;
+}
